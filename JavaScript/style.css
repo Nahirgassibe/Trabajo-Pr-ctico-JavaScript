@@ -1,0 +1,29 @@
+body {
+    background-color: aliceblue;
+}
+
+h1 {
+    text-align: center;
+    color: darkred;
+}
+
+p {
+    text-transform: none;
+    color: black;
+}
+
+h2 {
+    text-align: justify;
+    color: grey;
+}
+
+a  {
+    text-align: justify;
+    color: steelblue;
+}
+
+button {
+    background-color: rgb(140, 189, 181);
+    color: black;
+    border-radius: 5px;
+}
